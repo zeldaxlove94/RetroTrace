@@ -1,0 +1,33 @@
+# Data and model availability
+
+The code repository includes frozen protocol settings, fixed-500 target
+identifiers, aggregate numerical results, original source hashes and
+synthetic CPU regression fixtures. It does not contain the full per-target
+result archive, generation caches or trained neural assets.
+
+## Benchmark sources
+
+- **PaRoutes n5:** https://zenodo.org/records/7341155 . Exact target and stock
+  hashes and a verified-download helper are documented in [ASSETS.md](ASSETS.md).
+- **ChEMBL-1000 challenge targets:** `Data/Test/chembl_1000.pkl` in
+  https://github.com/L-AJ/GuideRetro . This is the challenge-filtered benchmark
+  collection used by PDVN and GuideRetro, not all of ChEMBL.
+- **ChEMBL evaluation stock:** `dataset/origin_dict.csv` from the
+  author-linked `retro_data.zip`, with 23,081,629 data rows. The source link,
+  exact hashes and audit procedure are retained in
+  [the Phase34 asset protocol](../experiments/weighted_astar_v1/PHASE34_CHEMBL1000_README.md).
+  The file is not redistributed; upstream access and terms apply.
+- **Underlying ORD resource:** https://open-reaction-database.org/ . The
+  project-specific ORD Retro 50K Closed v2 processed split is a distinct asset;
+  its release location and access terms have not yet been supplied.
+
+## Trained assets and result archive
+
+DeepSeek-R1-Distill-Qwen-7B is obtained from its upstream distribution.
+Project-specific graph/reranker checkpoints and Edit/Product LoRA adapters
+are not bundled. Their release location, license and access procedure remain
+to be confirmed by the authors. The same applies to a stable archive of
+full per-target outcomes and saved routes and a versioned code/test-data DOI.
+
+These pending items should not be described as already deposited or
+available on request. A repository link alone does not supply them.

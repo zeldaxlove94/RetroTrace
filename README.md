@@ -1,4 +1,9 @@
-# Retrosynthesis search evaluation
+# RetroTrace
+
+Source-preserving evaluation of search allocation and generation policies in
+LLM-based multistep retrosynthesis.
+
+Repository: https://github.com/zeldaxlove94/RetroTrace
 
 Working code release for **Evaluating Search Allocation and Generation Policies
 in LLM-Based Multistep Retrosynthesis**. This repository preserves the project's
@@ -79,8 +84,9 @@ all historical outputs as current evidence.
 
 ## Release status
 
-The repository is being prepared as a **private working repository** under
-`zeldaxlove94`. No license grant or public availability claim is made yet.
+The author has selected **RetroTrace** as the software name and authorized
+public code release under `zeldaxlove94/RetroTrace`. Upload and public-access
+verification are being completed; no open-source license grant is made yet.
 See [license status](LICENSE_PENDING.md), [citation status](CITATION_PENDING.md)
 and [release checklist](docs/RELEASE_CHECKLIST.md). A stable public code/data
 archive and author-approved model access terms are still needed for submission.
