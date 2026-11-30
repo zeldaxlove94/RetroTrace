@@ -84,9 +84,9 @@ all historical outputs as current evidence.
 
 ## Release status
 
-The author has selected **RetroTrace** as the software name and authorized
-public code release under `zeldaxlove94/RetroTrace`. Upload and public-access
-verification are being completed; no open-source license grant is made yet.
+The source is publicly accessible at `zeldaxlove94/RetroTrace`.
+Data and model access are documented in [DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md).
+An open-source license has not yet been selected.
 See [license status](LICENSE_PENDING.md), [citation status](CITATION_PENDING.md)
 and [release checklist](docs/RELEASE_CHECKLIST.md). A stable public code/data
 archive and author-approved model access terms are still needed for submission.

@@ -3,7 +3,7 @@
 - [x] Copy original planning, training dependencies and companion protocols.
 - [x] Add source hashes, portable paths and chemistry-only regression entry point.
 - [x] Exclude models, full inventories, caches, manuscript files and credentials.
-- [ ] Confirm the intended private GitHub repository and authenticated owner.
+- [x] Verify the public RetroTrace repository, requested owner and source tree.
 - [ ] Select the public license and confirm source ownership.
 - [ ] Confirm model/adapter access and redistribution terms.
 - [ ] Complete the exact archived runtime/training/decoder metadata.
