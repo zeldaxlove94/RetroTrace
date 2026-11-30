@@ -1,0 +1,8 @@
+{
+  "note": "Asset path template only; generate the full manifest with freeze_manifest.py. No weights or valid fingerprints are supplied here.",
+  "base_model": "models/base",
+  "dgta_checkpoint": "models/graph.pt",
+  "edit_adapter": "models/edit",
+  "product_adapter": "models/product",
+  "reranker_checkpoint": "models/reranker.pt"
+}

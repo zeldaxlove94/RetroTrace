@@ -1,0 +1,99 @@
+{
+  "schema": "frozen-paper-aggregates-v1",
+  "endpoint": "computational_inventory_closure_with_necessary_element_source_gate",
+  "not_new_measurements": true,
+  "fixed500": {
+    "targets": 500,
+    "weighted_astar": {
+      "successes": 296,
+      "requests": 25569
+    },
+    "meea_style": {
+      "successes": 277,
+      "requests": 29030
+    },
+    "retrostar_zero": {
+      "successes": 245,
+      "requests": 44240
+    },
+    "molset_mcts": {
+      "successes": 206,
+      "requests": 35155
+    },
+    "additional_budget_cascade": {
+      "successes": 337,
+      "requests": 56790
+    }
+  },
+  "component500": {
+    "targets": 500,
+    "dual": {
+      "successes": 296,
+      "requests": 25569,
+      "time_limit_failures": 59
+    },
+    "product": {
+      "successes": 310,
+      "requests": 25879,
+      "time_limit_failures": 27
+    },
+    "edit": {
+      "successes": 172,
+      "requests": 29303,
+      "time_limit_failures": 116
+    }
+  },
+  "full_n5": {
+    "targets": 10000,
+    "stage1": {
+      "successes": 6851,
+      "requests": 406194
+    },
+    "cascade": {
+      "successes": 7486,
+      "requests": 842154
+    }
+  },
+  "chembl": {
+    "all": {
+      "targets": 1000,
+      "successes": 690,
+      "requests": 29105
+    },
+    "training_nonoverlap": {
+      "targets": 999,
+      "successes": 689,
+      "requests": 29101
+    }
+  },
+  "paired_search_discordances": {
+    "weighted_vs_meea": [
+      21,
+      2
+    ],
+    "weighted_vs_retrostar": [
+      54,
+      3
+    ],
+    "weighted_vs_mcts": [
+      92,
+      2
+    ]
+  },
+  "paired_component_discordances": {
+    "dual_vs_product": [
+      34,
+      48
+    ],
+    "dual_vs_edit": [
+      135,
+      11
+    ]
+  },
+  "interpretation": {
+    "fixed_dual_advantage_over_product_established": false,
+    "external_complete_system_ranking": false,
+    "chemical_feasibility_established": false,
+    "benchmark_wide_chemical_error_rate_estimated": false
+  }
+}

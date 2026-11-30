@@ -1,0 +1,2 @@
+# Frozen source hashes are byte-based. Preserve every file's original EOL bytes.
+* -text

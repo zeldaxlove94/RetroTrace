@@ -1,0 +1,92 @@
+{
+  "schema": "corrected-retrosynthesis-protocol-reference-v1",
+  "status": "Frozen protocol reference; not an instruction to launch a new experiment",
+  "search": {
+    "weight": 1.5,
+    "step_penalty": 0.0,
+    "max_depth": null,
+    "request_limit": 100,
+    "time_limit_seconds": 300,
+    "seed": 42,
+    "first_solution_stop": true,
+    "heuristic": {
+      "heavy_atoms_coefficient": "1/12",
+      "rings_coefficient": 0.35,
+      "specified_chiral_atoms_coefficient": 0.15,
+      "minimum_per_molecule": 1
+    }
+  },
+  "generation": {
+    "branch_mode": "dual",
+    "num_beams_per_branch": 5,
+    "sequences_per_branch": 5,
+    "max_input_length": 1024,
+    "max_new_tokens": 256,
+    "atom_center_threshold": 0.85,
+    "ranking": "generator_score",
+    "fusion": "within_surviving_branch_softmax_then_equal_active_branch_mixture",
+    "learned_reranker_in_stage1": false
+  },
+  "endpoint": {
+    "inventory_closure": true,
+    "finite_rooted_acyclic": true,
+    "all_components_parse": true,
+    "each_non_hydrogen_element_precursor_count_at_least_product_count": true,
+    "experimental_feasibility_established": false
+  },
+  "data": {
+    "paroutes_targets": 10000,
+    "paroutes_unique_canonical_stock": 13326,
+    "development_targets": 50,
+    "fixed_comparison_targets": 500,
+    "chembl_targets": 1000,
+    "chembl_exact_training_product_nonoverlap_targets": 999
+  },
+  "comparison": {
+    "retrostar_value": "constant_zero",
+    "mcts": {
+      "value_constant": 0.5,
+      "policy_temperature": 3.0,
+      "pucb_constant": 100
+    },
+    "meea_style": {
+      "simulations": 100,
+      "cpuct": 4.0,
+      "heuristic": "shared_complexity",
+      "original_path_consistency_value_model": false
+    },
+    "component_caps": {
+      "dual": [
+        5,
+        5
+      ],
+      "product": [
+        0,
+        10
+      ],
+      "edit": [
+        10,
+        0
+      ]
+    },
+    "component_cache_exposure_matched": false,
+    "native_graph_cache_batch_semantics_retained": true
+  },
+  "fallback": {
+    "stage2": "RetroStar-0/global_softmax/frozen_learned_score",
+    "stage3": "RetroStar-0/branch_conditional_max/frozen_learned_score",
+    "each_stage_additional_requests": 100,
+    "each_stage_additional_seconds": 300
+  },
+  "statistics": {
+    "interval": "Wilson_95_percent",
+    "search_paired": "two_sided_exact_McNemar_unadjusted_three_contrasts",
+    "component_paired": "two_sided_exact_McNemar_Holm_two_contrasts",
+    "route_shape_bootstrap": {
+      "resamples": 2000,
+      "seed": 42,
+      "target_paired": true,
+      "pointwise_exploratory": true
+    }
+  }
+}

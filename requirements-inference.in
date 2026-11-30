@@ -1,0 +1,14 @@
+# Dependency inventory, NOT an exact lock or a locally validated GPU environment.
+# Choose a compatible CUDA/PyTorch/Transformers stack and record exact versions.
+torch
+transformers
+peft
+accelerate
+datasets
+numpy
+rdkit
+syntheseus==0.8.0
+tqdm
+more-itertools
+omegaconf
+# Optional: wandb for the original training scripts; bitsandbytes for quantized loading.
