@@ -89,4 +89,4 @@ Data and model access are documented in [DATA_AVAILABILITY.md](docs/DATA_AVAILAB
 See [the MIT License](LICENSE), [citation metadata](CITATION_PENDING.md)
 and [release checklist](docs/RELEASE_CHECKLIST.md). Project-specific weights
 are approved for release under MIT; processed ORD data retain CC BY-SA 4.0.
-Their hosted access locations will be added after upload and verification.
+The [model/result archive](https://huggingface.co/perrylin315/RetroTrace-models/tree/f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05) and [processed ORD splits](https://huggingface.co/datasets/perrylin315/RetroTrace-ORD-50K/tree/155aa6ecc2cab28ee8870a1a7667a95f374c8f30) are public at fixed, hash-verified revisions. The model repository also includes the MIT code snapshot and training/protocol audits. See [the publication receipt](docs/HF_RELEASE_20261201.json) for exact files and SHA-256 values.

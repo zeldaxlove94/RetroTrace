@@ -1,0 +1,87 @@
+{
+  "status": "PUBLIC_AND_HASH_VERIFIED",
+  "owner": "perrylin315",
+  "repositories": {
+    "perrylin315/RetroTrace-models": {
+      "type": "model",
+      "revision": "f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05",
+      "url": "https://huggingface.co/perrylin315/RetroTrace-models",
+      "revision_url": "https://huggingface.co/perrylin315/RetroTrace-models/tree/f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05",
+      "files": [
+        {
+          "path": "retrotrace_models_20261201.tar.gz",
+          "bytes": 318045591,
+          "sha256": "996207f081479ecfe265c359f14d4d5f28a146c81f002004f2b6c6bbce6e98c2"
+        },
+        {
+          "path": "retrotrace_results_compact_20261201.tar.gz",
+          "bytes": 15767534,
+          "sha256": "952bd903c3496f0f40f2af65e03ab4b27581850eb7c5fc611a96e254be600dec"
+        },
+        {
+          "path": "README.md",
+          "bytes": 3837,
+          "sha256": "d8b3403282e86b14f6b3f8d0d22d1ac62e79ae1dd725212a5ce2c74822a3780a"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1080,
+          "sha256": "78c4f1f3c4ebc38ce60439506133c94cff6c4f28c150c2bfc197a9a2f3a35a74"
+        },
+        {
+          "path": "LICENSES.md",
+          "bytes": 1456,
+          "sha256": "5e6fdd9d871ed9d06e1c2edc2ca261063263c0d864e5d8ec52cccdd9e58d3743"
+        },
+        {
+          "path": "models_checksums.json",
+          "bytes": 3106,
+          "sha256": "203d9372d83a9cf90ccbdfe2a8342c01c7b0af4bb038a75ac22cbae452835326"
+        },
+        {
+          "path": "RetroTrace-protocols-and-audits_20261201.zip",
+          "bytes": 123842,
+          "sha256": "da28486225e2f4037d23fbfddf63214522e1bb4d2916a8a5941fec1a59c32be2"
+        },
+        {
+          "path": "RetroTrace-code-35b3c583876c.zip",
+          "bytes": 588808,
+          "sha256": "1da01ad078cd2f2a054f13a5a1c08e9b253da9c0b9f1a9b4c70eccdefc38e038"
+        },
+        {
+          "path": "archive_manifest.json",
+          "bytes": 2103,
+          "sha256": "329fbf190cfd316211b298d26d35bac1122b39d79c6598ec3a101b3066087393"
+        }
+      ]
+    },
+    "perrylin315/RetroTrace-ORD-50K": {
+      "type": "dataset",
+      "revision": "155aa6ecc2cab28ee8870a1a7667a95f374c8f30",
+      "url": "https://huggingface.co/datasets/perrylin315/RetroTrace-ORD-50K",
+      "revision_url": "https://huggingface.co/datasets/perrylin315/RetroTrace-ORD-50K/tree/155aa6ecc2cab28ee8870a1a7667a95f374c8f30",
+      "files": [
+        {
+          "path": "retrotrace_data_20261201.tar.gz",
+          "bytes": 56632867,
+          "sha256": "6bf529fa772f67fe312ad5b2a036f242a3781bff0d10b81a539fdf8948c515be"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2677,
+          "sha256": "133b790c5611c75d86fdb324bc0fc2824b39dd48a81f85793d6343baa0ea6818"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 20138,
+          "sha256": "3b2890eacd851373001c4a14623458e3adaf1b1967939aa9c38a318e28d61c00"
+        },
+        {
+          "path": "data_checksums.json",
+          "bytes": 2491,
+          "sha256": "d6b7ef572669cf5cd470ba8787cf8b05e572d8d8b3b2906dc7d069128225c592"
+        }
+      ]
+    }
+  }
+}

@@ -16,8 +16,10 @@ AST-based regression fixtures remain meaningful.
 - Bundled copies of Syntheseus, RDKit, PyTorch, Transformers or other dependencies.
 
 The author has approved MIT release terms for project-specific trained assets,
-and CC BY-SA 4.0 for the processed ORD corpus. The files are not bundled here;
-hosted access will be linked after upload and verification.
+and CC BY-SA 4.0 for the processed ORD corpus. The files are hosted separately:
+[model/result archive](https://huggingface.co/perrylin315/RetroTrace-models/tree/f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05) and [processed ORD splits](https://huggingface.co/datasets/perrylin315/RetroTrace-ORD-50K/tree/155aa6ecc2cab28ee8870a1a7667a95f374c8f30).
+Exact file identities and anonymous-access verification are recorded in
+[HF_RELEASE_20261201.json](HF_RELEASE_20261201.json).
 
 ## PaRoutes n5
 
@@ -53,6 +55,6 @@ Obtain Syntheseus 0.8.0 from its upstream distribution
 (https://github.com/microsoft/syntheseus); its MIT license is independent of
 this project's MIT license. Obtain the DeepSeek model from its official
 model distribution and follow the model card and upstream terms. The ChEMBL
-challenge collection, eMolecules stock and processed ORD corpus need their
-own provenance and access descriptions; no redistribution permission is
-assumed for them here.
+challenge collection and eMolecules stock retain upstream access and terms.
+The separately hosted processed ORD corpus retains CC BY-SA 4.0 and its
+original attribution; see [data availability](DATA_AVAILABILITY.md).

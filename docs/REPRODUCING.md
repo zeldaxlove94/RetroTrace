@@ -8,8 +8,10 @@
    inventories, model configuration and declared cache policy.
 
 Levels 1 and 2 are available from this code package. No full GPU rerun was
-performed while preparing it. Model files, full server environment metadata
-and all archived caches have not been published with this preparation.
+performed while preparing it. Frozen model files, processed training splits,
+training/environment records and compact saved results are now public at
+the revisions in [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md). Legacy raw
+generation caches and upstream base weights/inventories are not bundled.
 
 ## Fresh engineering run
 
@@ -66,5 +68,6 @@ The original graph and adapter training code is retained for inspection:
 `train_dgta_retro_v2_typed.py`, `prepare_dgta_retro_v2_sft.py` and
 `train_retro_completion_lora.py`. Fallback feature/scorer code is in
 `experiments/reranker_v1/`. Exact frozen graph/adapter optimizer, selection,
-decoder and environment metadata still require the author's training archive;
-current CLI defaults must not be relabelled as the historical run settings.
+decoder and environment metadata were verified against the training archive
+published with the [frozen models and protocol audits](https://huggingface.co/perrylin315/RetroTrace-models/tree/f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05).
+Use those records rather than current CLI defaults for historical settings.

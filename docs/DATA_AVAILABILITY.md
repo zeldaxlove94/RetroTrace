@@ -19,17 +19,28 @@ result archive, generation caches or trained neural assets.
   The file is not redistributed; upstream access and terms apply.
 - **Underlying ORD resource:** https://open-reaction-database.org/ . The
   project-specific ORD Retro 50K Closed v2 processed split is a distinct asset;
-  it retains CC BY-SA 4.0 and upstream attribution. Its hosted release link
-  will be added after upload and verification.
+  it retains CC BY-SA 4.0 and upstream attribution. The [frozen processed splits](https://huggingface.co/datasets/perrylin315/RetroTrace-ORD-50K/tree/155aa6ecc2cab28ee8870a1a7667a95f374c8f30)
+  include model-ready inputs and Edit/Product SFT examples.
 
 ## Trained assets and result archive
 
 DeepSeek-R1-Distill-Qwen-7B is obtained from its upstream distribution.
 Project-specific graph/reranker checkpoints and Edit/Product LoRA adapters
-are not bundled. The author approved MIT terms for these project assets.
-Their hosted locations and the final per-target result archive will be linked
-after upload and verification. The processed ORD corpus has separate CC BY-SA
-4.0 terms; third-party base weights and inventories retain their upstream terms.
+are available under MIT in the [frozen model and results repository](https://huggingface.co/perrylin315/RetroTrace-models/tree/f3e606d3bd76cb5cb27dea01791e0c09b4fc0d05).
+It also contains all 20,309 saved target JSON records (including labelled
+smoke records), saved routes, summaries and training/protocol audits. The
+compact results retain 20,546 files; 185,114 legacy raw-candidate cache
+files are excluded. These caches are not required to inspect saved results,
+but replaying the historical cached inference runtime is a separate task.
+The MIT source snapshot at commit `35b3c583876c3403ba7622d20fb0cb657978c411`
+is archived alongside the models. The processed ORD corpus has separate
+CC BY-SA 4.0 terms; third-party base weights and inventories retain their
+upstream terms.
 
-Code versions can be identified by immutable Git commits. Asset records
-should cite the exact hosting revision after upload; no unissued DOI is claimed.
+Code versions are identified by immutable Git commits, and the links above
+point to fixed Hugging Face revisions. The release was checked anonymously
+against every published file hash; see [the receipt](HF_RELEASE_20261201.json).
+The local compact archive was rebuilt with byte-identical payload files;
+its gzip container hash differs from the original server compact archive.
+Both identities and the file-level verification are retained in the manifest.
+No unissued DOI is claimed.
