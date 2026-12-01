@@ -19,15 +19,17 @@ result archive, generation caches or trained neural assets.
   The file is not redistributed; upstream access and terms apply.
 - **Underlying ORD resource:** https://open-reaction-database.org/ . The
   project-specific ORD Retro 50K Closed v2 processed split is a distinct asset;
-  its release location and access terms have not yet been supplied.
+  it retains CC BY-SA 4.0 and upstream attribution. Its hosted release link
+  will be added after upload and verification.
 
 ## Trained assets and result archive
 
 DeepSeek-R1-Distill-Qwen-7B is obtained from its upstream distribution.
 Project-specific graph/reranker checkpoints and Edit/Product LoRA adapters
-are not bundled. Their release location, license and access procedure remain
-to be confirmed by the authors. The same applies to a stable archive of
-full per-target outcomes and saved routes and a versioned code/test-data DOI.
+are not bundled. The author approved MIT terms for these project assets.
+Their hosted locations and the final per-target result archive will be linked
+after upload and verification. The processed ORD corpus has separate CC BY-SA
+4.0 terms; third-party base weights and inventories retain their upstream terms.
 
-These pending items should not be described as already deposited or
-available on request. A repository link alone does not supply them.
+Code versions can be identified by immutable Git commits. Asset records
+should cite the exact hosting revision after upload; no unissued DOI is claimed.

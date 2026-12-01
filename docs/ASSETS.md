@@ -15,9 +15,9 @@ AST-based regression fixtures remain meaningful.
 - Credentials, browser/session files, local environments or the manuscript.
 - Bundled copies of Syntheseus, RDKit, PyTorch, Transformers or other dependencies.
 
-The owner must confirm access and release permissions for the trained assets.
-The submission-ready availability statement cannot be completed from this
-code repository alone.
+The author has approved MIT release terms for project-specific trained assets,
+and CC BY-SA 4.0 for the processed ORD corpus. The files are not bundled here;
+hosted access will be linked after upload and verification.
 
 ## PaRoutes n5
 
@@ -51,7 +51,7 @@ cache requires matching identities; otherwise use a fresh cache.
 
 Obtain Syntheseus 0.8.0 from its upstream distribution
 (https://github.com/microsoft/syntheseus); its MIT license is independent of
-this project's pending license. Obtain the DeepSeek model from its official
+this project's MIT license. Obtain the DeepSeek model from its official
 model distribution and follow the model card and upstream terms. The ChEMBL
 challenge collection, eMolecules stock and processed ORD corpus need their
 own provenance and access descriptions; no redistribution permission is

@@ -8,7 +8,7 @@ Repository: https://github.com/zeldaxlove94/RetroTrace
 Working code release for **Evaluating Search Allocation and Generation Policies
 in LLM-Based Multistep Retrosynthesis**. This repository preserves the project's
 planning sources, provides chemistry-only regressions, and documents the frozen
-evaluation protocol. Publication metadata and the public license are pending.
+evaluation protocol. Project source code is released under the MIT License.
 
 ## What is evaluated
 
@@ -86,7 +86,7 @@ all historical outputs as current evidence.
 
 The source is publicly accessible at `zeldaxlove94/RetroTrace`.
 Data and model access are documented in [DATA_AVAILABILITY.md](docs/DATA_AVAILABILITY.md).
-An open-source license has not yet been selected.
-See [license status](LICENSE_PENDING.md), [citation status](CITATION_PENDING.md)
-and [release checklist](docs/RELEASE_CHECKLIST.md). A stable public code/data
-archive and author-approved model access terms are still needed for submission.
+See [the MIT License](LICENSE), [citation metadata](CITATION_PENDING.md)
+and [release checklist](docs/RELEASE_CHECKLIST.md). Project-specific weights
+are approved for release under MIT; processed ORD data retain CC BY-SA 4.0.
+Their hosted access locations will be added after upload and verification.
